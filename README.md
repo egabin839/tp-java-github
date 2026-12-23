@@ -4,11 +4,15 @@
 TP de gestion de versions avec Git et GitHub afin de suivre l'evolution d'un projet Java etape par etape.
 
 ## Objectifs
-Creer un convertisseur d'unites simple en Java et documenter son developpement sur GitHub.
+Developper un convertisseur d'unites en console en Java et tracer chaque etape du developpement via au moins 5 commits sur GitHub.
 
 ## Fonctionnalites realisees
-- Initialisation du projet et affichage du titre
+- Affichage du titre et du menu interactif en console
+- Conversion de temperatures : Celsius vers Fahrenheit et Fahrenheit vers Celsius
+- Conversion de distances : kilometres vers miles et miles vers kilometres
+- Verification de base des saisies utilisateur avec Scanner
 
 ## Technologies utilisees
 - Java
 - Git et GitHub
+- Windows PowerShell
